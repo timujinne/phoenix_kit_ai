@@ -1091,7 +1091,7 @@ msgstr "Request timeout"
 
 #: lib/phoenix_kit_ai/web/endpoints.ex:62
 #: lib/phoenix_kit_ai/web/endpoints.html.heex:221
-#: lib/phoenix_kit_ai/web/tasks.ex:1244
+#: lib/phoenix_kit_ai/web/tasks.ex:1256
 #, elixir-autogen, elixir-format
 msgid "Requests"
 msgstr "Requests"
@@ -1388,7 +1388,7 @@ msgstr "Token Limit"
 #: lib/phoenix_kit_ai/web/endpoints.ex:63
 #: lib/phoenix_kit_ai/web/endpoints.html.heex:224
 #: lib/phoenix_kit_ai/web/endpoints.html.heex:615
-#: lib/phoenix_kit_ai/web/tasks.ex:1245
+#: lib/phoenix_kit_ai/web/tasks.ex:1257
 #, elixir-autogen, elixir-format
 msgid "Tokens"
 msgstr "Tokens"
@@ -1848,8 +1848,8 @@ msgid "Please add at least one image"
 msgstr "Please add at least one image"
 
 #: lib/phoenix_kit_ai/web/playground.html.heex:279
-#: lib/phoenix_kit_ai/web/tasks.ex:716
-#: lib/phoenix_kit_ai/web/tasks.ex:900
+#: lib/phoenix_kit_ai/web/tasks.ex:724
+#: lib/phoenix_kit_ai/web/tasks.ex:912
 #, elixir-autogen, elixir-format
 msgid "Remove"
 msgstr "Remove"
@@ -2456,18 +2456,18 @@ msgstr "The provider does not report what this model can do. Tick what it can �
 msgid "Tools"
 msgstr "Tools"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:551
+#: lib/phoenix_kit_ai/web/tasks.ex:559
 #, elixir-autogen, elixir-format
 msgid "Each task is declared by a module. A call with a task is refused before it reaches the provider when the model lacks something the task needs."
 msgstr "Each task is declared by a module. A call with a task is refused before it reaches the provider when the model lacks something the task needs."
 
-#: lib/phoenix_kit_ai/web/tasks.ex:613
+#: lib/phoenix_kit_ai/web/tasks.ex:621
 #, elixir-autogen, elixir-format
 msgid "Endpoints in use:"
 msgstr "Endpoints in use:"
 
 #: lib/phoenix_kit_ai/web/components/task_model_picker.ex:108
-#: lib/phoenix_kit_ai/web/tasks.ex:1282
+#: lib/phoenix_kit_ai/web/tasks.ex:1301
 #, elixir-autogen, elixir-format
 msgid "Fits"
 msgstr "Fits"
@@ -2483,27 +2483,27 @@ msgid "JSON"
 msgstr "JSON"
 
 #: lib/phoenix_kit_ai/web/components/task_model_picker.ex:118
-#: lib/phoenix_kit_ai/web/tasks.ex:1292
+#: lib/phoenix_kit_ai/web/tasks.ex:1311
 #, elixir-autogen, elixir-format
 msgid "Lacks: %{needs}"
 msgstr "Lacks: %{needs}"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:305
+#: lib/phoenix_kit_ai/web/tasks.ex:308
 #, elixir-autogen, elixir-format
 msgid "Model catalogues refreshed"
 msgstr "Model catalogues refreshed"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:591
+#: lib/phoenix_kit_ai/web/tasks.ex:599
 #, elixir-autogen, elixir-format
 msgid "Module off"
 msgstr "Module off"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:598
+#: lib/phoenix_kit_ai/web/tasks.ex:606
 #, elixir-autogen, elixir-format
 msgid "Needs:"
 msgstr "Needs:"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:575
+#: lib/phoenix_kit_ai/web/tasks.ex:583
 #, elixir-autogen, elixir-format
 msgid "No module declares an AI task."
 msgstr "No module declares an AI task."
@@ -2513,24 +2513,24 @@ msgstr "No module declares an AI task."
 msgid "No provider of this model accepts all the request's parameters (%{params}). Remove the ones it does not support from the endpoint."
 msgstr "No provider of this model accepts all the request's parameters (%{params}). Remove the ones it does not support from the endpoint."
 
-#: lib/phoenix_kit_ai/web/tasks.ex:616
+#: lib/phoenix_kit_ai/web/tasks.ex:624
 #, elixir-autogen, elixir-format
 msgid "None chosen; the caller names an endpoint per call."
 msgstr "None chosen; the caller names an endpoint per call."
 
 #: lib/phoenix_kit_ai/web/components/recommendations_panel.ex:241
 #: lib/phoenix_kit_ai/web/components/task_model_picker.ex:128
-#: lib/phoenix_kit_ai/web/tasks.ex:1302
+#: lib/phoenix_kit_ai/web/tasks.ex:1321
 #, elixir-autogen, elixir-format
 msgid "Not verified: %{needs}"
 msgstr "Not verified: %{needs}"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:563
+#: lib/phoenix_kit_ai/web/tasks.ex:571
 #, elixir-autogen, elixir-format
 msgid "Refresh catalogues"
 msgstr "Refresh catalogues"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:308
+#: lib/phoenix_kit_ai/web/tasks.ex:311
 #, elixir-autogen, elixir-format
 msgid "Some model catalogues could not be read"
 msgstr "Some model catalogues could not be read"
@@ -2561,7 +2561,7 @@ msgstr "What each AI task needs and whether its endpoints fit"
 msgid "images"
 msgstr "images"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:600
+#: lib/phoenix_kit_ai/web/tasks.ex:608
 #, elixir-autogen, elixir-format
 msgid "text only"
 msgstr "text only"
@@ -2713,7 +2713,7 @@ msgstr "free — the operator's limits and terms apply"
 msgid "%{email} has reached the %{name} (%{limit}) in the AI task %{task}."
 msgstr "%{email} has reached the %{name} (%{limit}) in the AI task %{task}."
 
-#: lib/phoenix_kit_ai/web/tasks.ex:685
+#: lib/phoenix_kit_ai/web/tasks.ex:693
 #, elixir-autogen, elixir-format
 msgid "A call is refused when nobody knows whether the model can do what its task needs. Declaring capabilities on an endpoint then needs this permission too."
 msgstr "A call is refused when nobody knows whether the model can do what its task needs. Declaring capabilities on an endpoint then needs this permission too."
@@ -2733,7 +2733,7 @@ msgstr "A user"
 msgid "AI task guard"
 msgstr "AI task guard"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:730
+#: lib/phoenix_kit_ai/web/tasks.ex:738
 #, elixir-autogen, elixir-format
 msgid "Add a person…"
 msgstr "Add a person…"
@@ -2743,40 +2743,40 @@ msgstr "Add a person…"
 msgid "An AI spending cap (%{cap}) refused a call. Calls are refused until spending is below it."
 msgstr "An AI spending cap (%{cap}) refused a call. Calls are refused until spending is below it."
 
-#: lib/phoenix_kit_ai/web/tasks.ex:945
-#: lib/phoenix_kit_ai/web/tasks.ex:1122
-#: lib/phoenix_kit_ai/web/tasks.ex:1203
+#: lib/phoenix_kit_ai/web/tasks.ex:957
+#: lib/phoenix_kit_ai/web/tasks.ex:1134
+#: lib/phoenix_kit_ai/web/tasks.ex:1215
 #, elixir-autogen, elixir-format
 msgid "Cancel"
 msgstr "Cancel"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:670
+#: lib/phoenix_kit_ai/web/tasks.ex:678
 #, elixir-autogen, elixir-format
 msgid "Changing the guard needs the “Manage the AI task guard” permission."
 msgstr "Changing the guard needs the “Manage the AI task guard” permission."
 
-#: lib/phoenix_kit_ai/web/tasks.ex:822
+#: lib/phoenix_kit_ai/web/tasks.ex:830
 #, elixir-autogen, elixir-format
 msgid "Days and months follow the site time zone. An empty limit is none; 0 allows nothing. Calls running at the same time can each go past a limit by their own size."
 msgstr "Days and months follow the site time zone. An empty limit is none; 0 allows nothing. Calls running at the same time can each go past a limit by their own size."
 
-#: lib/phoenix_kit_ai/web/tasks.ex:773
+#: lib/phoenix_kit_ai/web/tasks.ex:781
 #, elixir-autogen, elixir-format
 msgid "Each user, a day"
 msgstr "Each user, a day"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:774
+#: lib/phoenix_kit_ai/web/tasks.ex:782
 #, elixir-autogen, elixir-format
 msgid "Each user, a month"
 msgstr "Each user, a month"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:706
+#: lib/phoenix_kit_ai/web/tasks.ex:714
 #, elixir-autogen, elixir-format
 msgid "Every Owner"
 msgstr "Every Owner"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:851
-#: lib/phoenix_kit_ai/web/tasks.ex:876
+#: lib/phoenix_kit_ai/web/tasks.ex:859
+#: lib/phoenix_kit_ai/web/tasks.ex:888
 #, elixir-autogen, elixir-format
 msgid "Forgive"
 msgstr "Forgive"
@@ -2786,7 +2786,7 @@ msgstr "Forgive"
 msgid "Limit forgiven"
 msgstr "Limit forgiven"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:760
+#: lib/phoenix_kit_ai/web/tasks.ex:768
 #, elixir-autogen, elixir-format
 msgid "Limits and use:"
 msgstr "Limits and use:"
@@ -2801,24 +2801,24 @@ msgstr "Limits saved"
 msgid "Manage the AI task guard"
 msgstr "Manage the AI task guard"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1243
+#: lib/phoenix_kit_ai/web/tasks.ex:1255
 #, elixir-autogen, elixir-format
 msgid "Money"
 msgstr "Money"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:733
-#: lib/phoenix_kit_ai/web/tasks.ex:915
+#: lib/phoenix_kit_ai/web/tasks.ex:741
+#: lib/phoenix_kit_ai/web/tasks.ex:927
 #, elixir-autogen, elixir-format
 msgid "No matches"
 msgstr "No matches"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:883
-#: lib/phoenix_kit_ai/web/tasks.ex:1003
+#: lib/phoenix_kit_ai/web/tasks.ex:895
+#: lib/phoenix_kit_ai/web/tasks.ex:1015
 #, elixir-autogen, elixir-format
 msgid "None"
 msgstr "None"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:683
+#: lib/phoenix_kit_ai/web/tasks.ex:691
 #, elixir-autogen, elixir-format
 msgid "Only verified models"
 msgstr "Only verified models"
@@ -2828,7 +2828,7 @@ msgstr "Only verified models"
 msgid "Only verified models are allowed: declaring capabilities needs the “Manage the AI task guard” permission."
 msgstr "Only verified models are allowed: declaring capabilities needs the “Manage the AI task guard” permission."
 
-#: lib/phoenix_kit_ai/web/tasks.ex:857
+#: lib/phoenix_kit_ai/web/tasks.ex:869
 #, elixir-autogen, elixir-format
 msgid "People at a limit now:"
 msgstr "People at a limit now:"
@@ -2843,48 +2843,48 @@ msgstr "Personal limits removed"
 msgid "Personal limits saved"
 msgstr "Personal limits saved"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:882
+#: lib/phoenix_kit_ai/web/tasks.ex:894
 #, elixir-autogen, elixir-format
 msgid "Personal limits:"
 msgstr "Personal limits:"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:839
+#: lib/phoenix_kit_ai/web/tasks.ex:847
 #, elixir-autogen, elixir-format
 msgid "Reached: %{limit}"
 msgstr "Reached: %{limit}"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:942
+#: lib/phoenix_kit_ai/web/tasks.ex:954
 #, elixir-autogen, elixir-format
 msgid "Save"
 msgstr "Save"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:811
+#: lib/phoenix_kit_ai/web/tasks.ex:819
 #, elixir-autogen, elixir-format
 msgid "Save limits"
 msgstr "Save limits"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:732
-#: lib/phoenix_kit_ai/web/tasks.ex:914
+#: lib/phoenix_kit_ai/web/tasks.ex:740
+#: lib/phoenix_kit_ai/web/tasks.ex:926
 #, elixir-autogen, elixir-format
 msgid "Searching…"
 msgstr "Searching…"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:912
+#: lib/phoenix_kit_ai/web/tasks.ex:924
 #, elixir-autogen, elixir-format
 msgid "Set personal limits for…"
 msgstr "Set personal limits for…"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:668
+#: lib/phoenix_kit_ai/web/tasks.ex:676
 #, elixir-autogen, elixir-format
 msgid "Task guard"
 msgstr "Task guard"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:771
+#: lib/phoenix_kit_ai/web/tasks.ex:779
 #, elixir-autogen, elixir-format
 msgid "Task, a day"
 msgstr "Task, a day"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:772
+#: lib/phoenix_kit_ai/web/tasks.ex:780
 #, elixir-autogen, elixir-format
 msgid "Task, a month"
 msgstr "Task, a month"
@@ -2904,7 +2904,7 @@ msgstr "The AI task %{task} has used %{used} of its %{name} (%{limit})."
 msgid "The AI task %{task} uses the endpoint %{endpoint}, whose model now lacks: %{needs}."
 msgstr "The AI task %{task} uses the endpoint %{endpoint}, whose model now lacks: %{needs}."
 
-#: lib/phoenix_kit_ai/web/tasks.ex:297
+#: lib/phoenix_kit_ai/web/tasks.ex:300
 #, elixir-autogen, elixir-format
 msgid "The change was not saved"
 msgstr "The change was not saved"
@@ -2919,22 +2919,22 @@ msgstr "This AI task has reached its %{name}"
 msgid "Too many watchers"
 msgstr "Too many watchers"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:770
+#: lib/phoenix_kit_ai/web/tasks.ex:778
 #, elixir-autogen, elixir-format
 msgid "Used this month"
 msgstr "Used this month"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:769
+#: lib/phoenix_kit_ai/web/tasks.ex:777
 #, elixir-autogen, elixir-format
 msgid "Used today"
 msgstr "Used today"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:815
+#: lib/phoenix_kit_ai/web/tasks.ex:823
 #, elixir-autogen, elixir-format
 msgid "Warn at %{percent}%"
 msgstr "Warn at %{percent}%"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:803
+#: lib/phoenix_kit_ai/web/tasks.ex:811
 #, elixir-autogen, elixir-format
 msgid "Warn at, %"
 msgstr "Warn at, %"
@@ -2944,7 +2944,7 @@ msgstr "Warn at, %"
 msgid "Watchers saved"
 msgstr "Watchers saved"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:698
+#: lib/phoenix_kit_ai/web/tasks.ex:706
 #, elixir-autogen, elixir-format
 msgid "Who is told"
 msgstr "Who is told"
@@ -3030,7 +3030,7 @@ msgstr "the whole site"
 msgid "That person was not found"
 msgstr "That person was not found"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:827
+#: lib/phoenix_kit_ai/web/tasks.ex:835
 #, elixir-autogen, elixir-format
 msgid "Money is not counted for chat calls on %{endpoints}: the provider does not report what a call cost. Requests and tokens still apply."
 msgstr "Money is not counted for chat calls on %{endpoints}: the provider does not report what a call cost. Requests and tokens still apply."
@@ -3090,7 +3090,7 @@ msgstr "Previews, betas, free variants, aliases and models without a price: they
 msgid "Not verified"
 msgstr "Not verified"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:690
+#: lib/phoenix_kit_ai/web/tasks.ex:698
 #, elixir-autogen, elixir-format
 msgid "Without a catalogue (OpenAI, xAI, Z.ai) the capabilities have to be marked on the endpoint, or the calls are refused."
 msgstr "Without a catalogue (OpenAI, xAI, Z.ai) the capabilities have to be marked on the endpoint, or the calls are refused."
@@ -3115,9 +3115,9 @@ msgstr "%{email} is no longer blocked from the AI task %{task}."
 msgid "An AI task is near or at a limit, a spending cap refused a call, a task's model no longer fits it, a request was flagged as off-purpose, a task is used unusually, or a person was blocked or unblocked"
 msgstr "An AI task is near or at a limit, a spending cap refused a call, a task's model no longer fits it, a request was flagged as off-purpose, a task is used unusually, or a person was blocked or unblocked"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1029
-#: lib/phoenix_kit_ai/web/tasks.ex:1083
-#: lib/phoenix_kit_ai/web/tasks.ex:1119
+#: lib/phoenix_kit_ai/web/tasks.ex:1041
+#: lib/phoenix_kit_ai/web/tasks.ex:1095
+#: lib/phoenix_kit_ai/web/tasks.ex:1131
 #, elixir-autogen, elixir-format
 msgid "Block"
 msgstr "Block"
@@ -3132,12 +3132,12 @@ msgstr "Block lifted"
 msgid "Blocked"
 msgstr "Blocked"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1127
+#: lib/phoenix_kit_ai/web/tasks.ex:1139
 #, elixir-autogen, elixir-format
 msgid "Blocked now:"
 msgstr "Blocked now:"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1138
+#: lib/phoenix_kit_ai/web/tasks.ex:1150
 #, elixir-autogen, elixir-format
 msgid "By"
 msgstr "By"
@@ -3147,39 +3147,39 @@ msgstr "By"
 msgid "Change the limits of AI tasks, who is told about them and which models may be used; block a person from a task; see why a private task's request was flagged"
 msgstr "Change the limits of AI tasks, who is told about them and which models may be used; block a person from a task; see why a private task's request was flagged"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1011
+#: lib/phoenix_kit_ai/web/tasks.ex:1023
 #, elixir-autogen, elixir-format
 msgid "Flags"
 msgstr "Flags"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1058
-#: lib/phoenix_kit_ai/web/tasks.ex:1151
+#: lib/phoenix_kit_ai/web/tasks.ex:1070
+#: lib/phoenix_kit_ai/web/tasks.ex:1163
 #, elixir-autogen, elixir-format
 msgid "Hidden: the task is private"
 msgstr "Hidden: the task is private"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1065
+#: lib/phoenix_kit_ai/web/tasks.ex:1077
 #, elixir-autogen, elixir-format
 msgid "Journal row"
 msgstr "Journal row"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1172
-#: lib/phoenix_kit_ai/web/tasks.ex:1200
+#: lib/phoenix_kit_ai/web/tasks.ex:1184
+#: lib/phoenix_kit_ai/web/tasks.ex:1212
 #, elixir-autogen, elixir-format
 msgid "Lift"
 msgstr "Lift"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:700
+#: lib/phoenix_kit_ai/web/tasks.ex:708
 #, elixir-autogen, elixir-format
 msgid "Limits near or reached, spending caps, models that stop fitting, off-purpose flags, unusual use and blocks are sent to these people (and to the people a task names), never with a reason. Nobody chosen: every Owner."
 msgstr "Limits near or reached, spending caps, models that stop fitting, off-purpose flags, unusual use and blocks are sent to these people (and to the people a task names), never with a reason. Nobody chosen: every Owner."
 
-#: lib/phoenix_kit_ai/web/tasks.ex:418
+#: lib/phoenix_kit_ai/web/tasks.ex:421
 #, elixir-autogen, elixir-format
 msgid "No user"
 msgstr "No user"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1129
+#: lib/phoenix_kit_ai/web/tasks.ex:1141
 #, elixir-autogen, elixir-format
 msgid "Nobody"
 msgstr "Nobody"
@@ -3189,12 +3189,12 @@ msgstr "Nobody"
 msgid "Nobody but an Owner lifts their own block"
 msgstr "Nobody but an Owner lifts their own block"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1194
+#: lib/phoenix_kit_ai/web/tasks.ex:1206
 #, elixir-autogen, elixir-format
 msgid "Note"
 msgstr "Note"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1001
+#: lib/phoenix_kit_ai/web/tasks.ex:1013
 #, elixir-autogen, elixir-format
 msgid "Off-purpose flags, last 30 days:"
 msgstr "Off-purpose flags, last 30 days:"
@@ -3204,20 +3204,20 @@ msgstr "Off-purpose flags, last 30 days:"
 msgid "Only an Owner blocks an Owner or lifts their block"
 msgstr "Only an Owner blocks an Owner or lifts their block"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1010
-#: lib/phoenix_kit_ai/web/tasks.ex:1042
-#: lib/phoenix_kit_ai/web/tasks.ex:1136
+#: lib/phoenix_kit_ai/web/tasks.ex:1022
+#: lib/phoenix_kit_ai/web/tasks.ex:1054
+#: lib/phoenix_kit_ai/web/tasks.ex:1148
 #, elixir-autogen, elixir-format
 msgid "Person"
 msgstr "Person"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1043
-#: lib/phoenix_kit_ai/web/tasks.ex:1139
+#: lib/phoenix_kit_ai/web/tasks.ex:1055
+#: lib/phoenix_kit_ai/web/tasks.ex:1151
 #, elixir-autogen, elixir-format
 msgid "Reason"
 msgstr "Reason"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1137
+#: lib/phoenix_kit_ai/web/tasks.ex:1149
 #, elixir-autogen, elixir-format
 msgid "Since"
 msgstr "Since"
@@ -3237,7 +3237,7 @@ msgstr "That person is blocked from this task already"
 msgid "The AI task %{task} was asked for something outside its purpose. The flags are on the AI tasks page."
 msgstr "The AI task %{task} was asked for something outside its purpose. The flags are on the AI tasks page."
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1112
+#: lib/phoenix_kit_ai/web/tasks.ex:1124
 #, elixir-autogen, elixir-format
 msgid "The person cannot use the tasks of the group %{group} until the block is lifted."
 msgstr "The person cannot use the tasks of the group %{group} until the block is lifted."
@@ -3252,12 +3252,12 @@ msgstr "Unusual use of the AI task %{task} by %{email}: %{rule}."
 msgid "Unusual use of the AI task %{task}: %{rule}."
 msgstr "Unusual use of the AI task %{task}: %{rule}."
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1041
+#: lib/phoenix_kit_ai/web/tasks.ex:1053
 #, elixir-autogen, elixir-format
 msgid "When"
 msgstr "When"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:1107
+#: lib/phoenix_kit_ai/web/tasks.ex:1119
 #, elixir-autogen, elixir-format
 msgid "Why (seen by those who manage the guard)"
 msgstr "Why (seen by those who manage the guard)"
@@ -3292,12 +3292,18 @@ msgstr "a call of more than %{limit} tokens"
 msgid "more than %{limit} calls in an hour"
 msgstr "more than %{limit} calls in an hour"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:992
+#: lib/phoenix_kit_ai/web/tasks.ex:1004
 #, elixir-autogen, elixir-format
 msgid "The model flags off-purpose requests"
 msgstr "The model flags off-purpose requests"
 
-#: lib/phoenix_kit_ai/web/tasks.ex:994
+#: lib/phoenix_kit_ai/web/tasks.ex:1006
 #, elixir-autogen, elixir-format
 msgid "The module that uses this task asks the model to refuse what is not the task's purpose and to flag it. Off: no such instruction, and no flags are written."
 msgstr "The module that uses this task asks the model to refuse what is not the task's purpose and to flag it. Off: no such instruction, and no flags are written."
+
+#: lib/phoenix_kit_ai/web/tasks.ex:297
+#: lib/phoenix_kit_ai/web/tasks.ex:865
+#, elixir-autogen, elixir-format
+msgid "Limits per user are set by the task's module"
+msgstr "Limits per user are set by the task's module"
