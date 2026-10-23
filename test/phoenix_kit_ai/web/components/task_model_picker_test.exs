@@ -68,6 +68,7 @@ defmodule PhoenixKitAI.Web.Components.TaskModelPickerTest do
             provider: :openrouter,
             base_url: "https://openrouter.ai/api/v1",
             integration_uuid: "0191-int",
+            source_endpoint_uuid: "0191-source",
             context_length: 1_000_000,
             price_per_call: 0.0014,
             price_known?: true,
@@ -301,14 +302,14 @@ defmodule PhoenixKitAI.Web.Components.TaskModelPickerTest do
              [
                "Умеют всё нужное (проверено)",
                "Должна уметь:",
-               "Уже работали в этой задаче",
+               "Модели, использованные в этой задаче",
                "цена не известна",
                "бесплатная — лимиты"
              ]},
             {"et",
              [
                "Oskavad kõike vajalikku (kontrollitud)",
-               "Selles ülesandes juba töötanud",
+               "Selles ülesandes kasutatud mudelid",
                "hind pole teada"
              ]}
           ] do
@@ -361,6 +362,8 @@ defmodule PhoenixKitAI.Web.Components.TaskModelPickerTest do
       assert URI.decode_query(query) == %{
                "model" => "google/gemini-flash",
                "integration_uuid" => "0191-int",
+               "source_endpoint_uuid" => "0191-source",
+               "provider" => "openrouter",
                "name" => "Gemini Flash"
              }
     end

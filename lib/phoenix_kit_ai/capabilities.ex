@@ -284,6 +284,7 @@ defmodule PhoenixKitAI.Capabilities do
   @spec catalogue_kind(String.t() | nil, String.t() | nil) ::
           :openrouter | :anthropic | :deepseek | :mistral | nil
   def catalogue_kind(provider, base_url) do
+    provider = if is_binary(provider), do: Endpoint.base_provider(provider), else: provider
     host = host(base_url)
 
     Enum.find_value(@catalogues, fn {kind, key, catalogue_host} ->

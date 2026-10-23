@@ -13,8 +13,9 @@ is no hardcoded provider whitelist. Implements the `PhoenixKit.Module`
 behaviour for auto-discovery by the host application; it is a library, and the
 host supplies endpoint and router (`config/` exists only for tests).
 
-- **Depends on:** `phoenix_kit` `~> 2.38` (Hex; the floor is where
-  `PhoenixKit.Activity.log/3` and `PhoenixKitWeb.Actor` ship). No sibling
+- **Depends on:** `phoenix_kit` `~> 2.63` (Hex; the floor is where
+  `PhoenixKit.Module.oban_crons/0` ships, needed for guard-event pruning;
+  Activity and Actor also need at least 2.38). No sibling
   `phoenix_kit_*` deps. Non-kit deps: `phoenix_live_view` `~> 1.1`, `gettext` `~> 1.0`, `xai`
   `~> 0.2` (realtime voice only — `Xai.Realtime`; `gun`/`mint` are deliberately
   not added so cowlib's CVE surface stays out of the tree), `rustler`
@@ -208,8 +209,9 @@ Repo-local aliases:
   the row is written without it (`user_uuid` nil, the submitted id kept in
   `metadata["unresolved_refs"]`, a warning logged) and counts toward the
   endpoint and global caps but never the per-user one. The same applies to
-  an `endpoint_uuid` or `prompt_uuid` that names no row. Cap the endpoint or
-  the site for visitors.
+  an `endpoint_uuid` or `prompt_uuid` that names no row. Task limits read a
+  `user_uuid:` that is not a uuid as no user: the task's own limits apply,
+  the per-user ones do not. Cap the endpoint or the site for visitors.
 - Spend caps read the usage table; concurrent callers overshoot by their
   in-flight calls, and a database error fails open. Treat a cap as a brake
   on a runaway day, not as a hard invoice ceiling.
